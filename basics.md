@@ -1,0 +1,23 @@
+## Intro
+- Docker is the entrypoint of advanced engineering
+- Docker + GO
+- Prerequisites
+  - OS, CPU, Process
+  - SP vs BP
+  - Context switching | PCB
+  - Concurrency vs Parallelism
+  - Thread
+  - Separate stack for separate thread
+- DevOps
+- 1950 revolution: shipping container
+- Dock = Port
+- Docker (british english) = a person who loads/unloads the goods from the ship to the dock
+- **Docker is a platform**, provides multiple tools
+- Different version/OS, problems in server, Ghost Behave
+- Solomon Hykes, in 2010, a new company: dotClout, engineering team, internal tool
+- In 2013, Solomon explained (5 min), OSS: docker
+  - loads/unloads container (OS, Software, Dependency all in package)
+- Image: container's screen shot
+- Technology docker can distribute container to any server
+- Docker is huge, can hang the PC
+- In 2014, Google introduced Kubernetes (inspired from Docker)
